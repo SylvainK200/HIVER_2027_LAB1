@@ -1,0 +1,57 @@
+Problème : Optimisation de la sélection de produits dans un panier de commande
+Contexte
+Une entreprise de commerce électronique dispose d'une liste de produits provenant de plusieurs commandes clients. Chaque produit possède une valeur qui représente son bénéfice net pour l'entreprise.
+
+Avant de préparer une commande, le système doit sélectionner un ensemble de produits en respectant certaines contraintes commerciales.
+
+L'entreprise autorise la suppression de certains produits de la liste initiale afin de constituer une sélection optimale.
+Objectif
+Vous êtes chargé de développer un algorithme permettant de sélectionner les produits qui maximisent le bénéfice total.
+
+Les règles sont les suivantes :
+1. Chaque produit est représenté par un entier indiquant son bénéfice net.
+2. Un même produit (identifié par sa valeur dans cet exercice) ne peut être sélectionné qu'une seule fois.
+3. Les produits sélectionnés doivent former un ensemble continu dans la liste après suppression des produits non retenus.
+4. Le bénéfice total des produits sélectionnés doit être maximal.
+5. Le nombre de produits sélectionné doit être minimal.
+6. L'algorithme doit retourner le bénéfice total et la liste des produits correspondants en maintenant l'ordre avec lequel ces produits sont fournis.
+7. La liste doit fournir au moins un élément.
+
+
+Exemples
+
+***********************************************
+Exemple 1
+
+Entrée : profits = [1, 2, 3, 4, 5]
+Explication :
+
+Tous les produits peuvent être sélectionnés puisqu'ils possèdent des bénéfices distincts.
+Bénéfice total : 1 + 2 + 3 + 4 + 5 = 15.
+Résultat : (15,[1, 2, 3, 4, 5])
+
+************************************************
+Exemple 2
+Entrée : profits = [1, 1, 0, 1, 1]
+
+Explication :
+
+L'entreprise décide de ne conserver qu'un seul produit parmi ceux ayant un bénéfice de 1.
+
+Les autres produits sont supprimés.
+
+Résultat : (1, [1])
+
+************************************************
+Exemple 3
+
+Entrée : profits = [1, 2, -1, -2, 1, 0, -1]
+
+Explication :
+Le système peut supprimer certains produits pour obtenir une sélection optimale.
+
+Il conserve les produits ayant les bénéfices suivants :[1, 2]
+
+Bénéfice total : 3.
+
+Résultat : (3, [1, 2])

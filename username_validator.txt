@@ -1,0 +1,11 @@
+Exercice : Validateur de noms d'utilisateur
+1. Contexte
+Une plateforme en ligne souhaite développer une fonction permettant de vérifier la validité des noms d'utilisateur lors de la création d'un compte.
+
+Un nom d'utilisateur est considéré comme valide s'il respecte les règles suivantes :
+1. Il contient entre 5 et 15 caractères.
+2. Il commence par une lettre.
+3. Il ne contient que des lettres, des chiffres et le caractère _.
+4. Il contient au moins une lettre et au moins un chiffre.
+5. Il ne doit pas contenir deux caractères _ consécutifs.
+La fonction retourne True si le nom d'utilisateur est valide et False dans le cas contraire.
